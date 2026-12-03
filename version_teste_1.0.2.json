@@ -3,3 +3,19 @@
   "notes": "Teste de atualizacao automatica 1.0.2",
   "download_url": "https://github.com/isidoroperes36-byte/autoponto-updates/releases/download/1.0.2/autoponto_teste_1.0.2.zip"
 }
+```[cite: 1, 2]
+
+<Steps>
+  <Step subtitle="No editor do arquivo JSON no GitHub" title="Colar o JSON completo com o valor da versão">
+    Apague o conteúdo atual do arquivo e cole o bloco JSON acima, mantendo `"1.0.2"` entre aspas e a vírgula após `"1.0.2"`.
+    *Verification:* A linha `"version": "1.0.2",` aparece completa e sem sublinhado vermelho de erro no editor.
+  </Step>
+  <Step subtitle="No canto superior direito do editor" title="Salvar a alteração no repositório">
+    Clique em **Commit changes...** e confirme na janela seguinte.
+    *Verification:* O GitHub retorna à visualização do arquivo sem mensagem de erro e mostra o conteúdo atualizado.
+  </Step>
+  <Step subtitle="No navegador" title="Abrir o link Raw para conferir o JSON">
+    Clique no botão **Raw** no canto superior direito do arquivo no GitHub.
+    *Verification:* O navegador exibe o JSON formatado com `"version": "1.0.2"` e o link do `.zip`[cite: 1].
+  </Step>
+</Steps>
